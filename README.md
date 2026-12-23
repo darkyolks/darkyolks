@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @darkyolks
 - 👀 Interested in IT automation, threat hunting and network security.
-- 🌱 I’m currently studying for the PMAT and PNPT from TCM.
+- 🌱 I’m currently studying for BTL2.
 - 📷 DALL-E for the profile picture.
 
 <!---
